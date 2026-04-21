@@ -152,3 +152,20 @@ func LookupStaticModelInfo(modelID string) *ModelInfo {
 
 	return nil
 }
+
+// GetGitHubCopilotModels returns the available models for GitHub Copilot.
+func GetGitHubCopilotModels() []*ModelInfo {
+	now := int64(1732752000)
+	return []*ModelInfo{
+		{ID: "gpt-4o", Object: "model", Created: now, OwnedBy: "github-copilot", Type: "github-copilot", DisplayName: "GPT-4o", ContextLength: 128000, MaxCompletionTokens: 16384},
+		{ID: "gpt-4o-mini", Object: "model", Created: now, OwnedBy: "github-copilot", Type: "github-copilot", DisplayName: "GPT-4o Mini", ContextLength: 128000, MaxCompletionTokens: 16384},
+		{ID: "gpt-4.1", Object: "model", Created: now, OwnedBy: "github-copilot", Type: "github-copilot", DisplayName: "GPT-4.1", ContextLength: 128000, MaxCompletionTokens: 16384},
+		{ID: "gpt-4.1-mini", Object: "model", Created: now, OwnedBy: "github-copilot", Type: "github-copilot", DisplayName: "GPT-4.1 Mini", ContextLength: 128000, MaxCompletionTokens: 16384},
+		{ID: "o3-mini", Object: "model", Created: now, OwnedBy: "github-copilot", Type: "github-copilot", DisplayName: "O3 Mini", ContextLength: 200000, MaxCompletionTokens: 100000},
+		{ID: "o4-mini", Object: "model", Created: now, OwnedBy: "github-copilot", Type: "github-copilot", DisplayName: "O4 Mini", ContextLength: 200000, MaxCompletionTokens: 100000},
+		{ID: "claude-3.5-sonnet", Object: "model", Created: now, OwnedBy: "github-copilot", Type: "github-copilot", DisplayName: "Claude 3.5 Sonnet", ContextLength: 200000, MaxCompletionTokens: 64000},
+		{ID: "claude-3.7-sonnet", Object: "model", Created: now, OwnedBy: "github-copilot", Type: "github-copilot", DisplayName: "Claude 3.7 Sonnet", ContextLength: 200000, MaxCompletionTokens: 64000},
+		{ID: "claude-sonnet-4", Object: "model", Created: now, OwnedBy: "github-copilot", Type: "github-copilot", DisplayName: "Claude Sonnet 4", ContextLength: 200000, MaxCompletionTokens: 64000},
+		{ID: "gemini-2.5-pro", Object: "model", Created: now, OwnedBy: "github-copilot", Type: "github-copilot", DisplayName: "Gemini 2.5 Pro", ContextLength: 1048576, MaxCompletionTokens: 65536},
+	}
+}
